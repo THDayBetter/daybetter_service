@@ -11,5 +11,18 @@
       "auth_failed": "Invalid authentication",
       "connection_error": "Unable to connect to DayBetter"
     }
+  },
+  "entity": {
+    "sensor": {
+      "temperature": {
+        "name": "Temperature"
+      },
+      "humidity": {
+        "name": "Humidity"
+      },
+      "battery": {
+        "name": "Battery"
+      }
+    }
   }
 }
