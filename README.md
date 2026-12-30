@@ -1,13 +1,13 @@
-# Daybetter Service for Home Assistant
+# DayBetter Service for Home Assistant
 
 [![hacs][hacs-badge]][hacs-url]
 [![GitHub Release][releases-badge]][releases-url]
 
-Custom integration for controlling Daybetter devices in Home Assistant.
+Custom integration for controlling DayBetter devices in Home Assistant.
 
 ## About
 
-This custom component allows Home Assistant to communicate with Daybetter devices using the official Daybetter API. It provides control and monitoring capabilities for your Daybetter-compatible smart devices.
+This custom component allows Home Assistant to communicate with DayBetter devices using the official DayBetter API. It provides control and monitoring capabilities for your DayBetter-compatible smart devices.
 
 ## Supported Devices
 
@@ -28,8 +28,8 @@ For all supported devices, you can find the **Home Assistant API credential** on
 
 Before installing this integration, you need to:
 
-1. Have a Daybetter account
-2. Register your devices with the Daybetter services
+1. Have a DayBetter account
+2. Register your devices with the DayBetter services
 3. Obtain the Home Assistant API credential from the DayBetter APP (see [Supported Devices](#supported-devices))
 
 ## Installation
@@ -38,7 +38,7 @@ Before installing this integration, you need to:
 
 1. Install [HACS](https://hacs.xyz/docs/setup/download/)
 2. Add this repository as a custom repository in HACS
-3. Search for "Daybetter Services" in the Integrations section
+3. Search for "DayBetter Services" in the Integrations section
 4. Install the integration
 5. Restart Home Assistant
 
@@ -52,7 +52,7 @@ Before installing this integration, you need to:
 
 1. Go to Settings > Devices & Services
 2. Click "Add Integration"
-3. Search for "Daybetter Services"
+3. Search for "DayBetter Services"
 4. Enter the **Home Assistant API credential** shown on the device's settings page in the DayBetter APP
 5. Complete the setup process
 
